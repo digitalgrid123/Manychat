@@ -1,0 +1,236 @@
+@import "tailwindcss";
+@import "./font.css";
+
+@theme {
+  --color-semi-transparent-white: rgba(255, 255, 255, 0.5);
+  --color-mint-soft: #edf2ed;
+  --color-dark-teal: #007257;
+  --color-electric-magenta: #fa0cf7;
+
+  --font-gravity: "Gravity", sans-serif;
+  --font-rooftop: "Rooftop", sans-serif;
+  --font-rooftop-mono: "RooftopMono", monospace;
+  --font-cofo-sans-mono: "CoFoSansMono", sans-serif;
+  --font-helvetica: "Helvetica", sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: "Rooftop", sans-serif;
+  }
+
+  body {
+    font-family: "Rooftop", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* Grid pattern styles */
+.bg-grid-pattern {
+  position: relative;
+  isolation: isolate;
+}
+
+.bg-grid-pattern::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.12) 1px,
+      transparent 0
+    ),
+    linear-gradient(180deg, rgba(0, 0, 0, 0.12) 1px, transparent 0);
+  background-size: 33.5vw 33.5vw;
+  background-position: 50%;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.bg-grid-pattern-white::before {
+  background-image: linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.12) 1px,
+      transparent 0
+    ),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.12) 1px, transparent 0);
+  background-size: 12.5vw 12.5vw;
+}
+
+.bg-amethyst {
+  --tw-bg-opacity: 1;
+  background-color: rgb(123 52 206 / var(--tw-bg-opacity, 1));
+}
+
+/* Ensure content sits above grid */
+.content-above-grid {
+  position: relative;
+  z-index: 1;
+}
+
+/* Grid debug mode (remove in production) */
+.grid-debug {
+  outline: 1px solid rgba(255, 255, 255, 0.2) !important;
+}
+
+.mc-text-h3 {
+  font-family: var(--font-rooftop);
+  font-size: 0.4rem;
+  line-height: 1.08;
+  letter-spacing: -0.04em;
+  font-weight: 600;
+  color: white;
+}
+
+/* Testimonials Section */
+@keyframes infiniteScroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(calc(-1 * var(--scroll-distance)));
+  }
+}
+
+.testimonial-track {
+  display: flex;
+  gap: 2rem;
+  animation: infiniteScroll var(--duration) linear infinite;
+  width: fit-content;
+}
+
+.testimonial-track.paused {
+  animation-play-state: paused;
+}
+
+.testimonial-item {
+  flex-shrink: 0;
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  min-width: fit-content;
+}
+
+.testimonial-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.testimonial-followers {
+  font-size: 12px;
+  color: #999;
+}
+
+.testimonial-quote {
+  color: #000;
+  line-height: 0.6;
+  letter-spacing: 0.01em;
+  font-weight: 400;
+  font-size: 15px;
+  opacity: 0.8;
+  transition: opacity 0.3s ease;
+}
+
+.testimonial-item:hover .testimonial-quote {
+  opacity: 1;
+}
+
+.testimonial-link {
+  font-size: 0.75rem;
+  color: #999;
+  text-decoration: none;
+  font-weight: 400;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: color 0.3s ease;
+}
+
+.testimonial-link:hover {
+  color: #666;
+}
+
+.testimonial-link:hover .arrow {
+  transform: translateX(4px);
+}
+
+.arrow {
+  width: 1.6rem;
+  height: 1.6rem;
+  opacity: 0.4;
+  transition: transform 0.5s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.arrow::after {
+  content: "→";
+  font-size: 1.2rem;
+  line-height: 1;
+}
+
+.mc-text-h1 {
+  font-size: 70px;
+  line-height: 0.82;
+  letter-spacing: -0.02em;
+}
+
+.mc-text-h2 {
+  line-height: 0.82;
+  letter-spacing: -0.02em;
+  font-weight: 400;
+}
+
+.mc-text-p {
+  line-height: 1.4;
+  letter-spacing: 0.01em;
+}
+
+.mc-text-body {
+  line-height: 1.4;
+  letter-spacing: 0.01em;
+  font-weight: 400;
+}
+
+.mc-text-label {
+  line-height: 1.4;
+  letter-spacing: 0.01em;
+}
+
+.mc-text-caption {
+  line-height: 1.4;
+  letter-spacing: 0.01em;
+}
+
+.bg-template-graid-pattern {
+  position: relative;
+  isolation: isolate;
+}
+
+.bg-template-graid-pattern::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.12) 1px,
+      transparent 0
+    ),
+    linear-gradient(180deg, rgba(0, 0, 0, 0.12) 1px, transparent 0);
+  background-size: 12.5vw 12.5vw;
+  background-position: 50%;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.content-above-template-grid {
+  position: relative;
+  z-index: 1;
+}
+
+.mc-text-h6 {
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+}

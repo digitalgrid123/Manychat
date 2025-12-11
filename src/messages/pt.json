@@ -1,0 +1,203 @@
+{
+  "navigation": {
+    "menu": {
+      "product": {
+        "label": "Produto",
+        "dropdown": {
+          "instagram": {
+            "label": "Instagram",
+            "description": "Automatize seu Marketing no Instagram"
+          },
+          "whatsapp": {
+            "label": "WhatsApp",
+            "description": "Conecte com seus Clientes Instantaneamente"
+          },
+          "messenger": {
+            "label": "Messenger",
+            "description": "Chatbot #1 do Facebook Messenger"
+          },
+          "tiktok": {
+            "label": "TikTok",
+            "description": "Transforme Visualizações em Lucros com Automação."
+          },
+          "manychat": {
+            "label": "Manychat AI",
+            "description": "Um Jeito Mais Inteligente de Automatizar Chats"
+          }
+        }
+      },
+      "solutions": "Soluções",
+      "agencies": "Agências",
+      "pricing": "Preços",
+      "resources": "Recursos"
+    },
+    "buttons": {
+      "getStarted": "Começar",
+      "signIn": "Entrar"
+    }
+  },
+  "heroSection": {
+    "heading": {
+      "line1": "Seu Instagram",
+      "line2": "acabou de ficar mais inteligente"
+    },
+    "description": "Envie links, responda perguntas, colete leads e feche vendas — automaticamente — e pare de tratar o engajamento como um trabalho em tempo integral.",
+    "buttons": {
+      "getStarted": "Começar"
+    },
+    "automatically": {
+      "sectionTitle": "Automaticamente",
+      "replyToDMs": "Responder DMs",
+      "getNewFollowers": "Obter novos seguidores",
+      "replyToComments": "Responder comentários",
+      "sendLinks": "Enviar links"
+    },
+    "chatBubbles": {
+      "alt1": "Você está pronto para obter esse link?",
+      "alt2": "Sim, me envie",
+      "alt3": "Aqui está o link"
+    }
+  },
+  "featuresCarousel": {
+    "slides": {
+      "0": {
+        "title": "Transforme comentários em conversas que vendem",
+        "description": "\"Quanto custa?\" ou \"Vocês enviam para Marte?\" Resposta instantânea. Boom — carteiras se abrem, dinheiro chega, e você nem pisca."
+      },
+      "1": {
+        "title": "Capture todos os leads",
+        "description": "Pegue e-mails e números direto dos DMs. Seguidores são fofos. Leads pagam as contas."
+      },
+      "2": {
+        "title": "Aumente o engajamento (e seu alcance)",
+        "description": "Gere mais conversas, acumule engajamento, e deixe o algoritmo do Instagram abençoar seu alcance."
+      },
+      "3": {
+        "title": "Recupere seu tempo",
+        "description": "Automatize o trabalho pesado para que você possa realmente crescer seu negócio, ou até… tirar uma soneca."
+      }
+    },
+    "buttons": {
+      "getStarted": "Começar"
+    },
+    "nextSection": {
+      "title": "Próxima Seção",
+      "description": "Conteúdo aparece aqui após o carrossel"
+    }
+  },
+  "instagramGrowth": {
+    "heading": "Coloque o crescimento do Instagram no piloto automático",
+    "description": "Gerenciando todo mundo que quer um pedaço do seu tempo em DMs e comentários? Aqui está como tornamos o engajamento (em escala) muito mais fácil."
+  },
+  "privacyBanner": {
+    "title": "Informações de Privacidade",
+    "description": "Nós e nossos parceiros usamos tecnologias como cookies e processamos dados pessoais para fornecer nossos serviços e melhorar sua experiência.",
+    "links": {
+      "privacyPolicy": "Política de Privacidade",
+      "moreInformation": "Mais Informações"
+    },
+    "buttons": {
+      "ok": "OK"
+    }
+  },
+  "interactiveTemplates": {
+    "heading": "Veja como funciona",
+    "templates": {
+      "0": {
+        "title": "Diga olá aos novos seguidores",
+        "description": "Envie automaticamente uma DM aos novos seguidores — diga olá, compartilhe um brinde gratuito ou faça uma oferta. Transforme seguidores em fãs e fãs em clientes."
+      },
+      "1": {
+        "title": "Execute sorteios que realmente crescem sua audiência",
+        "description": "Crie sorteios virais que exijam seguir, curtir e compartilhar. Verifique automaticamente as entradas e escolha vencedores para crescer sua audiência organicamente."
+      },
+      "2": {
+        "title": "Entregue imãs de leads perfeitamente",
+        "description": "Envie PDFs, guias ou conteúdo exclusivo instantaneamente quando alguém enviar DM com uma palavra-chave. Sem trabalho manual — apenas configure e esqueça."
+      },
+      "3": {
+        "title": "Inicie conversas de vendas",
+        "description": "Qualifique leads automaticamente com perguntas inteligentes. Direcione os prospects quentes para sua equipe de vendas enquanto nutre outros com acompanhamentos automatizados."
+      },
+      "4": {
+        "title": "Reserve compromissos ou chamadas diretamente",
+        "description": "Permita que os clientes agendem reuniões, consultas ou chamadas diretamente pelas suas DMs. Sincronize com seu calendário e envie lembretes automáticos."
+      }
+    },
+    "buttons": {
+      "checkItOut": "Confira",
+      "getStarted": "Começar"
+    }
+  },
+  "instagramToday": {
+    "heading": "Comece a crescer no Instagram hoje",
+    "description": "Você já tem o suficiente em seu prato. Então tornamos o Manychat muito fácil de usar. A maioria das pessoas está funcionando em minutos."
+  },
+  "instagramWorkTime": {
+    "heading": "Pare de trabalhar horas extras. Comece a responder em tempo real.",
+    "description": "Continue colhendo vitórias mesmo enquanto dorme.",
+    "before": {
+      "label": "Antes do Manychat:",
+      "title": "Você está fazendo IG do jeito difícil",
+      "items": {
+        "0": "PERDENDO TEMPO RESPONDENDO A MESMA RESPOSTA CANSADA EM CADA DM.",
+        "1": "PERDENDO LEADS PORQUE VOCÊ NÃO CONSEGUE RESPONDER RÁPIDO O SUFICIENTE.",
+        "2": "DEIXANDO COMENTÁRIOS SE ACUMULAREM ENQUANTO VOCÊ ESTÁ OCUPADO FAZENDO TUDO MAIS.",
+        "3": "PERDENDO HORAS NA SUA CAIXA DE ENTRADA QUANDO VOCÊ DEVERIA ESTAR CRESCENDO SEU NEGÓCIO."
+      }
+    },
+    "after": {
+      "label": "Depois do Manychat:",
+      "title": "K.I.S.S. Mantenha simples... besta",
+      "items": {
+        "0": "CADA PERGUNTA OBTÉM RESPOSTA. RÁPIDO.",
+        "1": "LEADS? SALVOS, MARCADOS, RASTREADOS - BASICAMENTE EMBRULHADOS PARA VOCÊ",
+        "2": "CADA DM OU COMENTÁRIO SE TORNA UMA CHANCE DE VENDER (MESMO QUANDO VOCÊ ESTÁ OFFLINE)",
+        "3": "E VOCÊ? FINALMENTE, LIVRE PARA SE RELAXAR E SABOREAR SEU CAFÉ ENQUANTO AINDA ESTÁ QUENTE"
+      }
+    }
+  },
+  "instagramSteps": {
+    "heading": "Novo na automação? Não se preocupe.",
+    "description": "Sem mais caos na caixa de entrada. Sem mais respostas manuais. Sem mais tempo perdido. Comece a funcionar em MINUTOS.",
+    "steps": {
+      "0": {
+        "title": "Registre-se gratuitamente",
+        "description": "Inicie seu teste gratuito — nenhum cartão de crédito necessário"
+      },
+      "1": {
+        "title": "Ative em minutos",
+        "description": "Sério, é tão simples assim"
+      },
+      "2": {
+        "title": "Cancele a qualquer momento",
+        "description": "Spoiler: você não vai querer ;)"
+      }
+    },
+    "buttons": {
+      "getStartedFree": "Começar Grátis",
+      "seePlans": "Ver Planos"
+    }
+  },
+  "faqAccordion": {
+    "heading": "Perguntas frequentes",
+    "faqs": {
+      "0": {
+        "question": "Usar Manychat vai bloquear minha conta do IG?",
+        "answer": "Nem um pouco. Na verdade, Manychat é um parceiro comercial oficial da Meta! 🤝"
+      },
+      "1": {
+        "question": "O que é Marketing por DM no Instagram?",
+        "answer": "O Marketing por DM no Instagram o ajuda a crescer seguidores, impulsionar engajamento, atrair leads, gerar vendas e responder aos clientes 24/7 — automatizando todo seu funil do Instagram enquanto responde perguntas frequentes e converte seguidores."
+      },
+      "2": {
+        "question": "O Marketing por DM no Instagram fará as conversas soarem como um robô, ou pode imitar minha voz?",
+        "answer": "*Beep* *boop* 🤖 Só brincando. É sua automação — você pode fazer com que diga (quase) tudo o que quiser. Use gíria, conte piadas de pai, fale em língua de porco — o que seus clientes esperam."
+      },
+      "3": {
+        "question": "Preciso saber codificar para configurar as automações?",
+        "answer": "Nenhuma codificação necessária! Nosso Automation Builder é intuitivo com opções para todos os níveis de habilidade — desde Quick Automations que o guiam passo a passo até nosso Flow Builder personalizável onde você pode criar soluções simples ou robustas. Além disso, nossa IA pode ajudá-lo a criar fluxos automaticamente. 👀"
+      }
+    }
+  }
+}

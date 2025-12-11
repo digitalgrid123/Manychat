@@ -1,0 +1,204 @@
+{
+  "navigation": {
+    "menu": {
+      "product": {
+        "label": "Product",
+        "dropdown": {
+          "instagram": {
+            "label": "Instagram",
+            "description": "Automate your Instagram Marketing"
+          },
+          "whatsapp": {
+            "label": "WhatsApp",
+            "description": "Connect with your Customers Instantly"
+          },
+          "messenger": {
+            "label": "Messenger",
+            "description": "Facebook Messenger chatbot #1"
+          },
+          "tiktok": {
+            "label": "TikTok",
+            "description": "Turn TikTok Views into Profits with Automation."
+          },
+          "manychat": {
+            "label": "Manychat AI",
+            "description": "A Smarter Way to Chat Automation"
+          }
+        }
+      },
+      "solutions": "Solutions",
+      "agencies": "Agencies",
+      "pricing": "Pricing",
+      "resources": "Resources"
+    },
+    "buttons": {
+      "getStarted": "Get Started",
+      "signIn": "Sign In"
+    }
+  },
+  "heroSection": {
+    "heading": {
+      "line1": "Your Instagram",
+      "line2": "just got smarter"
+    },
+    "description": "Send links, answer questions, collect leads, and close sales — automatically — and stop treating engagement like a full-time job.",
+    "buttons": {
+      "getStarted": "Get Started"
+    },
+
+    "chatBubbles": {
+      "alt1": "Are you ready to get that link",
+      "alt2": "Yeah, send it over",
+      "alt3": "Here's the link"
+    },
+    "automatically": {
+      "sectionTitle": "Automatically",
+      "replyToDMs": "Reply to DMs",
+      "getNewFollowers": "Get new followers",
+      "replyToComments": "Reply to comments",
+      "sendLinks": "Send links"
+    }
+  },
+  "featuresCarousel": {
+    "slides": {
+      "0": {
+        "title": "Turn comments into conversations that sell",
+        "description": "\"How much is this?\" or \"Do you ship to Mars?\" Instant reply. Boom — wallets open, money lands, and you didn't even blink."
+      },
+      "1": {
+        "title": "Catch every lead",
+        "description": "Grab emails and numbers straight from DMs. Followers are cute. Leads pay rent."
+      },
+      "2": {
+        "title": "Boost engagement (and your reach)",
+        "description": "Spark more convos, rake in engagement, and let Instagram's algorithm bless your reach."
+      },
+      "3": {
+        "title": "Steal back your time",
+        "description": "Automate the grind so you can actually grow your biz, or, even… take a nap."
+      }
+    },
+    "buttons": {
+      "getStarted": "Get Started"
+    },
+    "nextSection": {
+      "title": "Next Section",
+      "description": "Content appears here after carousel"
+    }
+  },
+  "instagramGrowth": {
+    "heading": "Put Instagram growth on autopilot",
+    "description": "Managing everyone who wants a piece of your time in DMs and comments? Here's how we making engaging (at scale) so much easier."
+  },
+  "privacyBanner": {
+    "title": "Privacy Information",
+    "description": "We and our partners are using technologies like cookies and processing personal data in order to provide our services and improve your experience.",
+    "links": {
+      "privacyPolicy": "Privacy Policy",
+      "moreInformation": "More Information"
+    },
+    "buttons": {
+      "ok": "OK"
+    }
+  },
+  "interactiveTemplates": {
+    "heading": "See how it works",
+    "templates": {
+      "0": {
+        "title": "Say hi to new followers",
+        "description": "Automatically DM new followers — say hi, share a freebie, or make an offer. Turn followers into fans, and fans into customers."
+      },
+      "1": {
+        "title": "Run giveaways that actually grow your audience",
+        "description": "Create viral giveaways that require follows, likes, and shares. Automatically verify entries and pick winners to grow your audience organically."
+      },
+      "2": {
+        "title": "Deliver lead magnets seamlessly",
+        "description": "Send PDFs, guides, or exclusive content instantly when someone DMs you a keyword. No manual work required — just set it and forget it."
+      },
+      "3": {
+        "title": "Kick off sales conversations",
+        "description": "Qualify leads automatically with smart questions. Route hot prospects to your sales team while nurturing others with automated follow-ups."
+      },
+      "4": {
+        "title": "Book appointments or calls directly",
+        "description": "Let customers book meetings, consultations, or calls right from your DMs. Sync with your calendar and send automatic reminders."
+      }
+    },
+    "buttons": {
+      "checkItOut": "Check it out",
+      "getStarted": "Get Started"
+    }
+  },
+  "instagramToday": {
+    "heading": "Start growing on Instagram today",
+    "description": "You've got enough on your plate. So we made Manychat stupid easy to use. Most folks are up and running in minutes."
+  },
+  "instagramWorkTime": {
+    "heading": "Stop working overtime. Start replying in real time.",
+    "description": "Keep collecting W's even while catching Z's.",
+    "before": {
+      "label": "Before Manychat:",
+      "title": "You're doing IG the hard way",
+      "items": {
+        "0": "WASTING TIME REPLYING THE SAME TIRED REPLY TO EVERY DM.",
+        "1": "MISSING LEADS BECAUSE YOU CAN'T RESPOND FAST ENOUGH.",
+        "2": "LETTING COMMENTS PILE UP WHILE YOU'RE BUSY DOING EVERYTHING ELSE.",
+        "3": "LOSING HOURS IN YOUR INBOX WHEN YOU SHOULD BE GROWING YOUR BUSINESS."
+      }
+    },
+    "after": {
+      "label": "After Manychat:",
+      "title": "K.I.S.S. Keep it simple... silly",
+      "items": {
+        "0": "EVERY QUESTION GETS ANSWERED. FAST.",
+        "1": "LEADS? SAVED, TAGGED, TRACKED-BASICALLY GIFT-WRAPPED FOR YOU",
+        "2": "EVERY DM OR COMMENT BECOMES A CHANCE TO SELL (EVEN WHEN YOU'RE OFFLINE)",
+        "3": "AND YOU? FINALLY, FREE TO KICK BACK AND SIP YOUR COFFEE WHILE IT'S STILL HOT"
+      }
+    }
+  },
+  "instagramSteps": {
+    "heading": "New to automation? Don't sweat it.",
+    "description": "No more inbox chaos. No more manual replies. No more wasted time. Get up in running in MINUTES.",
+    "steps": {
+      "0": {
+        "title": "Sign up for free",
+        "description": "Start your free trial — no credit card required"
+      },
+      "1": {
+        "title": "Go live in minutes",
+        "description": "Seriously, it's that simple"
+      },
+      "2": {
+        "title": "Cancel anytime",
+        "description": "Spoiler: you won't want to ;)"
+      }
+    },
+    "buttons": {
+      "getStartedFree": "Get Started Free",
+      "seePlans": "See Plans"
+    }
+  },
+  "faqAccordion": {
+    "heading": "Frequently asked questions",
+    "faqs": {
+      "0": {
+        "question": "Will using Manychat get my IG account locked?",
+        "answer": "Not at all. In fact, Manychat is a Meta official business partner! 🤝"
+      },
+      "1": {
+        "question": "What is Instagram DM Marketing?",
+        "answer": "Instagram DM Marketing helps you grow followers, boost engagement, attract leads, drive sales, and respond to customers 24/7—automating your entire Instagram funnel while answering FAQs and converting followers."
+      },
+      "2": {
+        "question": "Will Instagram DM Marketing make conversations sound like a robot, or can it mimic my voice?",
+        "answer": "*Beep* *boop* 🤖 Just kidding. It's your automation — you can make it say (almost) anything you want. Use slang, tell dad jokes, speak pig latin—whatever your customers expect."
+      },
+      "3": {
+        "question": "Do I need to know how to code to set up the automations?",
+        "answer": "No coding needed! Our Automation Builder is intuitive with options for every skill level—from Quick Automations that guide you step-by-step to our customizable Flow Builder where you can create simple or robust solutions. Plus, our AI can help build flows for you automatically. 👀"
+      }
+    }
+  }
+}
